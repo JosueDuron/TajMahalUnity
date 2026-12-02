@@ -2,6 +2,26 @@
 
 Proyecto preparado con Unity 6000.3.26f1 y URP 17.3.0. Incluye el modelo Taj Mahal, jardines formales, estanque reflectante, iluminación por horarios, materiales y controles de recorrido.
 
+## Capturas
+
+### Entrada principal iluminada de noche
+![Entrada principal iluminada de noche](docs/images/01-entrada-nocturna.png)
+
+### Interior de la tumba con los cenotafios
+![Interior de la tumba con los cenotafios](docs/images/02-interior-tumba.png)
+
+### Vista aérea del conjunto desde el editor
+![Vista aérea del conjunto desde el editor](docs/images/03-vista-aerea-editor.png)
+
+### Jardines y estanque al mediodía
+![Jardines y estanque al mediodía](docs/images/04-jardines-mediodia.png)
+
+### El Taj Mahal de noche desde el estanque
+![El Taj Mahal de noche desde el estanque](docs/images/05-taj-mahal-noche.png)
+
+### Patio de entrada y fuente nocturna
+![Patio de entrada y fuente nocturna](docs/images/06-patio-fuente-noche.png)
+
 ## Abrir
 
 1. Instala Unity 6000.3.26f1 con el módulo Windows Build Support (IL2CPP o Mono).
