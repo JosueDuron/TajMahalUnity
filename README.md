@@ -59,5 +59,18 @@ En el editor de Unity selecciona **Taj Mahal > Build Windows x64**. El resultado
 - El FPS indicado depende del equipo. La prueba realizada en el editor superó 30 FPS; registra una medición con Unity Profiler en el equipo del laboratorio para incluirla en el informe.
 - Completa nombres del equipo, docente, curso, fecha, repositorio GitHub y evidencias reales antes de entregar la tarea académica.
 
+## Créditos
+
+- chromatravel [@chromatravel]. (2026, 19 de julio). Video del Taj Mahal [Video]. TikTok. <https://www.tiktok.com/@chromatravel/video/7664044680870448405>
+- Eurasia Viajes. (s.f.). Mausoleo de Gur-Emir. <https://eurasia.travel/es/uzbekistan/samarkand/guremir-mausoleum/>
+- mundoiacr [@mundoiacr]. (2026, 3 de julio). Video del Taj Mahal [Video]. TikTok. <https://www.tiktok.com/@mundoiacr/video/7658262321101376789>
+- SP Sat Productions. (2025). Street Lights Pack 01 [Paquete de assets 3D]. Unity Asset Store. <https://assetstore.unity.com/packages/3d/props/exterior/street-lights-pack-01-309482>
+- Stylized Low Poly Egyptian Golden Sarcophagus and Pedestal [Modelo 3D]. (s.f.). CGTrader. <https://www.cgtrader.com/free-3d-models/architectural/decoration/stylized-low-polyegyptian-golden-sarcophagus-and-pedestal>
+- Su'ud A. (2014). The Gate of Taj-Mahal [Modelo 3D]. 3D Warehouse. <https://3dwarehouse.sketchup.com/model/fb18d991ab87d7536faa554cf2cc4cd0/TheGate-of-Taj-Mahal>
+- UNESCO, Centro del Patrimonio Mundial. (s.f.-a). Taj Mahal. <https://whc.unesco.org/es/list/252>
+- UNESCO, Centro del Patrimonio Mundial. (s.f.-b). Tumba de Humayun, Delhi. <https://whc.unesco.org/es/list/232>
+- Unity Technologies. (2025). Shader Graph. <https://docs.unity3d.com/Packages/com.unity.shadergraph@latest>
+- Yughues. (2020). Yughues Free Bushes [Paquete de assets 3D]. Unity Asset Store. <https://assetstore.unity.com/packages/3d/vegetation/plants/yughues-free-bushes-13168>
+
 
 
